@@ -107,7 +107,7 @@ https://iptvlive.ahmed-bd-org.workers.dev/boishakhi-tv-1/index.m3u8#fb:M3U_World
 https://iptvlive.ahmed-bd-org.workers.dev/channel-i-hd-1/index.m3u8#fb:M3U_World_4K
 
 #EXTINF:-1 group-title="General",Channel S
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8#fb:M3U_World_4K
+https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chunks.m3u8
 
 #EXTINF:-1 group-title="General",Global TV
 https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8#fb:M3U_World_4K
@@ -134,7 +134,7 @@ https://playztv-apps.pages.dev/mohona-tv/index.m3u8#fb:M3U_World_4K
 https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
 
 #EXTINF:-1 group-title="General",Nexus Television
-https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8#fb:M3U_World_4K
+http://premiumtvs.space/live/YqXTywueEV/damp2purchase/411.ts
 
 #EXTINF:-1 group-title="General",Movie Bangla
 http://alvetv.com/moviebanglatv/8080/index.m3u8
@@ -203,8 +203,11 @@ https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8
 #EXTINF:-1 group-title="Sports",Fox Cricket
 http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/4748.ts#fb:M3U_World_4K
 
-#EXTINF:-1 group-title="Sports",T Sports HD
+#EXTINF:-1 group-title="Sports",T Sports 1
 https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8?e=1784102651&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&ip=52.157.32.49#fb:M3U_World_4K
+
+#EXTINF:-1 group-title="Sports",T Sports BD
+https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8#skym3u.dev
 
 #EXTINF:-1 group-title="Sports",TnT Sports 1
 https://tvsen5.aynaott.com/asdfadsf/index.m3u8#skym3u.dev
@@ -214,6 +217,9 @@ https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/h
 
 #EXTINF:-1 group-title="Sports",Cricbuzz 2
 http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts#fb:M3U_World_4K
+
+#EXTINF:-1 group-title="Sports",M Sports 
+https://cdn.rabta.stream/M-Sports/index.m3u8#skym3u.dev
 
 #EXTINF:-1 group-title="Sports",Sky Sports Cricket
 http://9174487.j18m.cc/live/2VZWJC3W/B7D7XK4T/1481175.m3u8?token=ShoJV0NcEgMVAFxaUAhVAlRTAF0JBFNdAAZWUVpRUwcDCFdTBlBUW1MaSUEXREVVBwg6DFUXC1UHDQFXDwBOR0RLBERvXVQbDRpcUlMEAwhRR0lHRVxcAREPAEoaRQsBEwJDBAAHBQkGCkdPRlVPRAMXCwRdalUBRVxTAxoPDBBdVE0UX1pvXVJVBA0AEg0SVkdJR1hGQUYJW0UKVBlAB1hME1dEURIDFQpcVl0SGxIFChALRUdIRgkXciIaGUAASUwEWENdX1cVAkcOV0UPEkpHDBZuR1QXR0dVB1VQEEcLGlEUHBZdWE9nBgwKXlJTEgwKC0IXC0YCFxxEVVoMDEVXE2lAXVQbDRpdUVcBBgFEGA==
@@ -250,7 +256,4 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/in
 
 #EXTINF:-1 group-title="Sports",Sports First TV
 https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8#skym3u.dev
-
-
-
 
