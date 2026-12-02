@@ -12,6 +12,9 @@ https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8#skym3u.dev
 #EXTINF:-1 group-title="General",DBC News
 https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
 
+#EXTINF:-1 group-title="General",Somoy TV
+https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+
 #EXTINF:-1 group-title="General",Ekattor TV
 https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8#fb:M3U_World_4K
 
@@ -78,8 +81,8 @@ https://playztv-apps.pages.dev/ananda-tv/index.m3u8#fb:M3U_World_4K
 #EXTINF:-1 group-title="General",Asian TV
 https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8#fb:M3U_World_4K
 
-#EXTINF:-1 group-title="General",Ayna TV
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 group-title="General",Probasi TV
+http://158.69.24.53:8080/probashi_tv/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
 
 
 #EXTINF:-1 group-title="General",Bangla TV 2
