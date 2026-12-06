@@ -7,7 +7,7 @@ https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8#skym3u.dev
 
 #EXTINF:-1 group-title="General",Btv News HD
-https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8#skym3u.dev
+https://streams.btvlive.gov.bd/live/222bfbfd-3a3d-4305-8937-ecd698b44f2b/BD/d96eb7f4-83c2-4472-9597-3568390a8ebf/index.m3u8
 
 #EXTINF:-1 group-title="General",DBC News
 https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
@@ -27,11 +27,20 @@ https://tvsen6.aynaott.com/YrVDF8gujkdh/index.m3u8
 #EXTINF:-1 group-title="General",News 24
 https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8?e=1784102534&u=ee5437a7-c16b-4700-b317-a41b77d5cba9#fb:M3U_World_4K
 
+#EXTINF:-1 group-title="General",Channel 1
+http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8
+
+#EXTINF:-1 group-title="General",Indepandent TV
+https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
+
 #EXTINF:-1 group-title="General",Jago News
 https://iptvlive.ahmed-bd-org.workers.dev/jago-news-24-1/index.m3u8#fb:M3U_World_4K
 
 #EXTINF:-1 group-title="General",Atn News
 https://tvsen6.aynaott.com/da6WMXAk/index.m3u8#tawfique-iptv
+
+#EXTINF:-1 group-title="General",Atn Bangla UK
+https://app.ncare.live/live-orgin/atnbanglauk-off.stream/playlist.m3u8
 
 #EXTINF:-1 group-title="General",Rtv
 https://tvsen5.aynaott.com/RtvHD/index.m3u8
@@ -60,8 +69,8 @@ https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8#fb:M3U_World_4K
 #EXTINF:-1 group-title="General",Gtv
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8#fb:M3U_World_4K
 
-#EXTINF:-1 group-title="General",News 21 Bangla TV
-http://103.190.133.68:1935/news21live/live/playlist.m3u8
+#EXTINF:-1 group-title="General",Channel 16
+http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="General",Bangla Vision
 https://tvsen5.aynaott.com/banglavision/index.m3u8
@@ -94,8 +103,8 @@ https://tvsen6.aynaott.com/y4mEVZNAbeNWTbd6Z2Pw/index.m3u8
 #EXTINF:-1 group-title="General",Deepto TV
 https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
 
-#EXTINF:-1 group-title="General",Channel 52
-https://tvsen6.aynaott.com/channel52/index.m3u8#tawfique-iptv
+#EXTINF:-1 group-title="General",Channel Europe
+https://stream.channeleuropetvboxlondon.co.uk/live/channeleurope/chunklist_w572284654.m3u8
 
 #EXTINF:-1 group-title="General",Boishaki TV
 https://iptvlive.ahmed-bd-org.workers.dev/boishakhi-tv-1/index.m3u8#fb:M3U_World_4K
@@ -158,7 +167,7 @@ https://tvsen7.aynaott.com/MadaniTV/index.m3u8#skym3u.dev
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
 
 #EXTINF:-1 group-title="General",Madina Live
-http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8#fb:M3U_World_4K
+https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
 
 #EXTINF:-1 group-title="General",Makka Live
 http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8#fb:M3U_World_4K
@@ -209,6 +218,9 @@ https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8#skym3u.dev
 #EXTINF:-1 group-title="Sports",TnT Sports 1
 https://tvsen5.aynaott.com/asdfadsf/index.m3u8#skym3u.dev
 
+#EXTINF:-1 group-title="Sports",Sky Sports Cricket
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+
 #EXTINF:-1 group-title="Sports",Cricbuzz
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Cricbuzz.m3u8#fb:M3U_World_4K
 
@@ -223,6 +235,24 @@ http://9174487.j18m.cc/live/2VZWJC3W/B7D7XK4T/1481175.m3u8?token=ShoJV0NcEgMVAFx
 
 #EXTINF:-1 group-title="Sports",Star Sports 2
 https://tvsen7.aynaott.com/ssport2hd/index.m3u8#fb:M3U_World_4K
+
+#EXTINF:-1 group-title="Sports",Sony sports 1
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
+
+#EXTINF:-1 group-title="Sports",Sony sports 2
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
+
+#EXTINF:-1 group-title="Sports",Sony sports 3
+http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts
+
+#EXTINF:-1 group-title="Sports",Sony sports 5
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
+
+#EXTINF:-1 group-title="Sports",Ten Cricket
+https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
+
+#EXTINF:-1 group-title="Sports",Ten sports
+https://live.msnetworks.net/ten-sports/master.m3u8#fb:M3U_World_4K
 
 #EXTINF:-1 group-title="Sports",Cricket Gold
 https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/89c639380cad51673fb21749602db018/4.m3u8?vg_cp=true&channel_name=cricketgold&ads.partner=yupptv&ads.network_name=yupptv#fb:M3U_World_4K
