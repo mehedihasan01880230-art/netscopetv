@@ -209,8 +209,8 @@ https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8
 #EXTINF:-1 group-title="Sports",Fox Cricket
 http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/4748.ts#fb:M3U_World_4K
 
-#EXTINF:-1 group-title="Sports",T Sports 1
-https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8?e=1784102651&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&ip=52.157.32.49#fb:M3U_World_4K
+#EXTINF:-1 group-title="Sports",PTV Sports 
+https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports",T Sports BD
 https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8#skym3u.dev
