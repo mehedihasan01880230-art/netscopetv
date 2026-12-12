@@ -25,7 +25,7 @@ https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8
 https://tvsen6.aynaott.com/dsrhshRnsfmjsfj/index.m3u8
 
 #EXTINF:-1 group-title="General",Channel 1
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd.m3u8
 
 #EXTINF:-1 group-title="General",Indepandent TV
 https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
@@ -34,31 +34,28 @@ https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
 https://iptvlive.ahmed-bd-org.workers.dev/jago-news-24-1/index.m3u8#fb:M3U_World_4K
 
 #EXTINF:-1 group-title="General",Atn News
-https://tvsen6.aynaott.com/da6WMXAk/index.m3u8#tawfique-iptv
+https://tvsen6.aynaott.com/da6WMXAksrtyhsysry/index.m3u8
 
 #EXTINF:-1 group-title="General",Atn Bangla UK
 https://app.ncare.live/live-orgin/atnbanglauk-off.stream/playlist.m3u8
 
 #EXTINF:-1 group-title="General",Rtv
-https://tvsen5.aynaott.com/RtvHD/index.m3u8
+https://tvsen5.aynaott.com/drtnsxursudrttnmnmftjtjk/index.m3u8
 
-#EXTINF:-1 group-title="General",My TV 2
-https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8#tawfique-iptv
+#EXTINF:-1 group-title="General",My TV HD
+https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8
 
 #EXTINF:-1 group-title="General",Masranga TV
 https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8#fb:M3U_World_4K
-
-#EXTINF:-1 group-title="General",Nagorik TV
-https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8#tawfique-iptv
 
 #EXTINF:-1 group-title="General",Ntv UK
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8#fb:M3U_World_4K
 
 #EXTINF:-1 group-title="General",Ntv
-https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8#fb:M3U_World_4K
+https://tvsen5.aynaott.com/xV4jEfdbtundrhurntd/index.m3u8
 
 #EXTINF:-1 group-title="General",Desh TV
-https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8#fb:M3U_World_4K
+https://tvsen6.aynaott.com/ryFkXfhmcgjfhfhfnf/index.m3u8
 
 #EXTINF:-1 group-title="General",Deepto TV
 https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8#fb:M3U_World_4K
@@ -66,14 +63,11 @@ https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8#fb:M3U_World_4K
 #EXTINF:-1 group-title="General",Gtv
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8#fb:M3U_World_4K
 
-#EXTINF:-1 group-title="General",Channel 16
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 group-title="General",Bangla Vision
-https://tvsen5.aynaott.com/banglavision/index.m3u8
+https://tvsen5.aynaott.com/tgUzrtunsdrhnsn/index.m3u8
 
 #EXTINF:-1 group-title="General",Ekhon TV
-https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8#fb:M3U_World_4K
+https://paid.freemahytr.workers.dev/ch/22.m3u8
 
 #EXTINF:-1 group-title="General",SA TV
 https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8#fb:M3U_World_4K
