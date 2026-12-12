@@ -36,6 +36,9 @@ https://iptvlive.ahmed-bd-org.workers.dev/jago-news-24-1/index.m3u8#fb:M3U_World
 #EXTINF:-1 group-title="General",Atn News
 https://tvsen6.aynaott.com/da6WMXAksrtyhsysry/index.m3u8
 
+#EXTINF:-1 group-title="General",ATN Bangla
+https://paid.freemahytr.workers.dev/ch/2.m3u8
+
 #EXTINF:-1 group-title="General",Atn Bangla UK
 https://app.ncare.live/live-orgin/atnbanglauk-off.stream/playlist.m3u8
 
@@ -66,14 +69,32 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 #EXTINF:-1 group-title="General",Bangla Vision
 https://tvsen5.aynaott.com/tgUzrtunsdrhnsn/index.m3u8
 
+#EXTINF:-1 group-title="General",Channel I
+https://paid.freemahytr.workers.dev/ch/16.m3u8
+
+#EXTINF:-1 group-title="General",Boishaki TV
+https://paid.freemahytr.workers.dev/ch/7.m3u8
+
+#EXTINF:-1 group-title="General",Ekushe TV
+https://paid.freemahytr.workers.dev/ch/23.m3u8
+
 #EXTINF:-1 group-title="General",Ekhon TV
 https://paid.freemahytr.workers.dev/ch/22.m3u8
 
 #EXTINF:-1 group-title="General",SA TV
 https://paid.freemahytr.workers.dev/ch/42.m3u8
 
+#EXTINF:-1 group-title="General",Bangla TV
+https://paid.freemahytr.workers.dev/ch/4.m3u8
+
+#EXTINF:-1 group-title="General",Channel 9
+https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
+
 #EXTINF:-1 group-title="General",Ananda TV
-https://playztv-apps.pages.dev/ananda-tv/index.m3u8#fb:M3U_World_4K
+https://paid.freemahytr.workers.dev/ch/0.m3u8
+
+#EXTINF:-1 group-title="General",Bjoy TV
+https://paid.freemahytr.workers.dev/ch/6.m3u8
 
 #EXTINF:-1 group-title="General",Asian TV
 https://paid.freemahytr.workers.dev/ch/1.m3u8
@@ -81,48 +102,20 @@ https://paid.freemahytr.workers.dev/ch/1.m3u8
 #EXTINF:-1 group-title="General",Probasi TV
 http://158.69.24.53:8080/probashi_tv/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
 
+#EXTINF:-1 group-title="General",Global TV
+https://paid.freemahytr.workers.dev/ch/25.m3u8
 
-#EXTINF:-1 group-title="General",Bangla TV 2
-https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8#skym3u.dev
-
-#EXTINF:-1 group-title="General",Bijoy TV
-https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8#fb:M3U_World_4K
-
-#EXTINF:-1 group-title="General",Ekushe TV
-https://tvsen6.aynaott.com/y4mEVZNAbeNWTbd6Z2Pw/index.m3u8
-
-#EXTINF:-1 group-title="General",Deepto TV
-https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
+#EXTINF:-1 group-title="General",Mohona TV
+https://paid.freemahytr.workers.dev/ch/33.m3u8
 
 #EXTINF:-1 group-title="General",Channel Europe
 https://stream.channeleuropetvboxlondon.co.uk/live/channeleurope/chunklist_w572284654.m3u8
 
-#EXTINF:-1 group-title="General",Boishaki TV
-https://iptvlive.ahmed-bd-org.workers.dev/boishakhi-tv-1/index.m3u8#fb:M3U_World_4K
-
-#EXTINF:-1 group-title="General",Channel I
-https://iptvlive.ahmed-bd-org.workers.dev/channel-i-hd-1/index.m3u8#fb:M3U_World_4K
-
-#EXTINF:-1 group-title="General",Global TV
-https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8#fb:M3U_World_4K
-
-#EXTINF:-1 group-title="General",ATN Bangla uK
-https://app.ncare.live/live-orgin/atnbanglauk-off.stream/playlist.m3u8
-
-#EXTINF:-1 group-title="General",ATN Bangla
-https://tvsen5.aynaott.com/atnbangla/index.m3u8#skym3u.dev
-
 #EXTINF:-1 group-title="General",G Series live
 https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8#fb:M3U_World_4K
 
-#EXTINF:-1 group-title="General",Mohona TV
-https://playztv-apps.pages.dev/mohona-tv/index.m3u8#fb:M3U_World_4K
-
-#EXTINF:-1 group-title="General",Channel 9
-https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
-
 #EXTINF:-1 group-title="General",Nexus Television
-http://premiumtvs.space/live/YqXTywueEV/damp2purchase/411.ts
+https://paid.freemahytr.workers.dev/ch/36.m3u8
 
 #EXTINF:-1 group-title="General",Movie Bangla
 http://alvetv.com/moviebanglatv/8080/index.m3u8
