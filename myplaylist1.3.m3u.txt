@@ -100,7 +100,7 @@ https://paid.freemahytr.workers.dev/ch/6.m3u8
 https://paid.freemahytr.workers.dev/ch/1.m3u8
 
 #EXTINF:-1 group-title="General",Probasi TV
-http://158.69.24.53:8080/probashi_tv/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+
 
 #EXTINF:-1 group-title="General",Global TV
 https://paid.freemahytr.workers.dev/ch/25.m3u8
@@ -123,8 +123,17 @@ http://alvetv.com/moviebanglatv/8080/index.m3u8
 #EXTINF:-1 group-title="General",Me TV
 https://iptvbd.live/metv1080/1080.m3u8
 
-#EXTINF:-1 group-title="General",Time Television
-https://cdn.streamcast.xyz/timetv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 group-title="General",News 21
+http://103.190.133.68:1935/news21live/live/playlist.m3u8#fb:M3U_World_4K
+
+#EXTINF:-1 group-title="General",JA TV
+https://dish.porosh.com.bd/hls/jtvnews.m3u8
+
+#EXTINF:-1 group-title="General",Channel S
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
+
+#EXTINF:-1 group-title="General",Desh Bangla tv
+https://play-gencdn.easypecker.com/gencdn/glaxytv/index.m3u8
 
 #EXTINF:-1 group-title="General",Iqra Bangla tv
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8
