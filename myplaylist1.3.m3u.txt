@@ -1,6 +1,6 @@
 #EXTM3U refresh="1" m3uautoload="1" cache="500"
 
-#EXTINF:-1 tvg-id="BTV.bd" tvg-name="BTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/btv-bd.png" group-title="Bangladesh",BTV
+#EXTINF:-1 tvg-id="BTV.bd" tvg-name="BTV" tvg-logo="https://www.tbsnews.net/bangladesh/committee-formed-ensure-autonomy-btv-bangladesh-betar-1169171#lg=1&slide=0" group-title="Bangladesh",BTV
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 
 #EXTINF:-1 tvg-id="BTVChattogram.bd" tvg-name="BTV Chattogram" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/btv-chattogram-bd.png" group-title="Bangladesh",BTV Chattogram
