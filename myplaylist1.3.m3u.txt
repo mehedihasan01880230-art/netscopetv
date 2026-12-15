@@ -6,6 +6,10 @@ https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 #EXTINF:-1 group-title="General",Btv Chattrogram
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
 
+#EXTINF:-1 https://www.btvlive.gov.bd/channel/BTV-News
+group-title="General",Btv News
+https://paid.7zzfvy.workers.dev/ch/14.m3u8
+
 #EXTINF:-1 group-title="General",DBC News
 https://tvsen6.aynaott.com/pF66Tkzxfnunutnusu/index.m3u8
 
