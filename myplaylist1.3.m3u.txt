@@ -51,7 +51,7 @@ https://tvsen5.aynaott.com/drtnsxursudrttnmnmftjtjk/index.m3u8
 #EXTINF:-1 tvg-id="MyTV.bd" tvg-name="My TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/my-tv-bd.png" group-title="Bangladesh",My TV HD
 https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8
 
-#EXTINF:-1 tvg-id="MaasrangaTV.bd" tvg-name="Maasranga TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/maasranga-tv-bd.png" group-title="Bangladesh",Maasranga TV
+#EXTINF:-1 tvg-id="MaasrangaTV.bd" tvg-name="Maasranga TV" tvg-logo="https://en.wikipedia.org/wiki/Maasranga_Television#/media/File:Maasranga_Television_Logo.jpg" group-title="Bangladesh",Maasranga TV
 https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8#fb:M3U_World_4K
 
 #EXTINF:-1 tvg-id="NTV.bd" tvg-name="NTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/ntv-bd.png" group-title="Bangladesh",NTV
