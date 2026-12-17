@@ -1,9 +1,10 @@
+
 #EXTM3U refresh="1" m3uautoload="1" cache="500"
 
-#EXTINF:-1 tvg-id="BTV.bd" tvg-name="BTV" tvg-logo="https://upload.wikimedia.org/wikipedia/bn/thumb/c/ca/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg/250px-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg.png" group-title="Bangladesh",BTV
+#EXTINF:-1 tvg-id="BTV.bd" tvg-name="BTV" tvg-logo="https://thumb.wikimedia.org/wikipedia/bn/thumb/c/ca/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg/250px-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg.png?utm_source=bn.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Bangladesh",BTV
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 
-#EXTINF:-1 tvg-id="BTVChattogram.bd" tvg-name="BTV Chattogram" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/52/BTV_Chattogram_Logo.svg/250px-BTV_Chattogram_Logo.svg.png" group-title="Bangladesh",BTV Chattogram
+#EXTINF:-1 tvg-id="BTVChattogram.bd" tvg-name="BTV Chattogram" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/5/52/BTV_Chattogram_Logo.svg/250px-BTV_Chattogram_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Bangladesh",BTV Chattogram
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
 
 #EXTINF:-1 tvg-id="BTVNews.bd" tvg-name="BTV News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/BTV_NEWS_Logo_-_Bangladesh_Television.png" group-title="News",BTV News
@@ -216,4 +217,65 @@ https://tvsen5.aynaott.com/asdfadsf/index.m3u8#skym3u.dev
 #EXTINF:-1 tvg-id="SkySportsCricket.uk" tvg-name="Sky Sports Cricket" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-cricket-uk.png" group-title="Sports",Sky Sports Cricket
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
 
-#EXTINF:-1 tvg-id="Cricbuzz.in" tvg-name="Cricbuzz" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePa
+#EXTINF:-1 tvg-id="Cricbuzz.in" tvg-name="Cricbuzz" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Cricbuzz_Logo.svg" group-title="Sports",Cricbuzz
+https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Cricbuzz.m3u8#fb:M3U_World_4K
+
+#EXTINF:-1 tvg-id="Cricbuzz2.in" tvg-name="Cricbuzz 2" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Cricbuzz_Logo.svg" group-title="Sports",Cricbuzz 2
+http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts#fb:M3U_World_4K
+
+#EXTINF:-1 tvg-id="MSports.pk" tvg-name="M Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/pakistan/ptv-sports-pk.png" group-title="Sports",M Sports
+https://cdn.rabta.stream/M-Sports/index.m3u8#skym3u.dev
+
+#EXTINF:-1 tvg-id="SkySportsCricket2.uk" tvg-name="Sky Sports Cricket (Backup)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-cricket-uk.png" group-title="Sports",Sky Sports Cricket (Backup)
+http://9174487.j18m.cc/live/2VZWJC3W/B7D7XK4T/1481175.m3u8?token=ShoJV0NcEgMVAFxaUAhVAlRTAF0JBFNdAAZWUVpRUwcDCFdTBlBUW1MaSUEXREVVBwg6DFUXC1UHDQFXDwBOR0RLBERvXVQbDRpcUlMEAwhRR0lHRVxcAREPAEoaRQsBEwJDBAAHBQkGCkdPRlVPRAMXCwRdalUBRVxTAxoPDBBdVE0UX1pvXVJVBA0AEg0SVkdJR1hGQUYJW0UKVBlAB1hME1dEURIDFQpcVl0SGxIFChALRUdIRgkXciIaGUAASUwEWENdX1cVAkcOV0UPEkpHDBZuR1QXR0dVB1VQEEcLGlEUHBZdWE9nBgwKXlJTEgwKC0IXC0YCFxxEVVoMDEVXE2lAXVQbDRpdUVcBBgFEGA==
+
+#EXTINF:-1 tvg-id="StarSports2.in" tvg-name="Star Sports 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-sports-2-in.png" group-title="Sports",Star Sports 2
+https://tvsen7.aynaott.com/ssport2hd/index.m3u8#fb:M3U_World_4K
+
+#EXTINF:-1 tvg-id="SonySportsTen1.in" tvg-name="Sony Sports 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-sports-ten-1-in.png" group-title="Sports",Sony Sports 1
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
+
+#EXTINF:-1 tvg-id="SonySportsTen2.in" tvg-name="Sony Sports 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-sports-ten-2-in.png" group-title="Sports",Sony Sports 2
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
+
+#EXTINF:-1 tvg-id="SonySportsTen3.in" tvg-name="Sony Sports 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-sports-ten-3-in.png" group-title="Sports",Sony Sports 3
+http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts
+
+#EXTINF:-1 tvg-id="SonySportsTen5.in" tvg-name="Sony Sports 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-sports-ten-5-in.png" group-title="Sports",Sony Sports 5
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
+
+#EXTINF:-1 tvg-id="TenCricket.in" tvg-name="Ten Cricket" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/ten-cricket-in.png" group-title="Sports",Ten Cricket
+https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
+
+#EXTINF:-1 tvg-id="TenSports.pk" tvg-name="Ten Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/pakistan/ten-sports-pk.png" group-title="Sports",Ten Sports
+https://live.msnetworks.net/ten-sports/master.m3u8#fb:M3U_World_4K
+
+#EXTINF:-1 tvg-id="CricketGold.in" tvg-name="Cricket Gold" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/ten-cricket-in.png" group-title="Sports",Cricket Gold
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/89c639380cad51673fb21749602db018/4.m3u8?vg_cp=true&channel_name=cricketgold&ads.partner=yupptv&ads.network_name=yupptv#fb:M3U_World_4K
+
+#EXTINF:-1 tvg-id="DDSports.in" tvg-name="DD Sports (720p)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/dd-sports-in.png" group-title="Sports",DD Sports (720p)
+https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8#fb:M3U_World_4K
+
+#EXTINF:-1 tvg-id="FoxSports1.us" tvg-name="Fox Sports 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-sports-1-us.png" group-title="Sports",Fox Sports 1
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8#fb:M3U_World_4K
+
+#EXTINF:-1 tvg-id="beINSports.qa" tvg-name="beIN Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-sports-qa.png" group-title="Sports",beIN Sports
+https://tvsen6.aynaott.com/beinsports/index.m3u8
+
+#EXTINF:-1 tvg-id="Sport1.de" tvg-name="Sport 1 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sport1-de.png" group-title="Sports",Sport 1 HD
+https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8#fb:M3U_World_4K
+
+#EXTINF:-1 tvg-id="beINSportsXtra.us" tvg-name="beIN Sports Extra" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bein-sports-xtra-us.png" group-title="Sports",beIN Sports Extra
+https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8#skym3u.dev
+
+#EXTINF:-1 tvg-id="SportsGrid.us" tvg-name="SportsGrid" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/sportsgrid-us.png" group-title="Sports",SportsGrid
+https://tvsen6.aynaott.com/SportsGrid/index.m3u8#skym3u.dev
+
+#EXTINF:-1 tvg-id="MarqueeSportsNetwork.us" tvg-name="Marquee Sports Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/marquee-sports-network-us.png" group-title="Sports",Marquee Sports Network
+https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8#skym3u.dev
+
+#EXTINF:-1 tvg-id="DDSportsHD.in" tvg-name="DD Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/dd-sports-in.png" group-title="Sports",DD Sports
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index_3.m3u8#skym3u.dev
+
+#EXTINF:-1 tvg-id="SportsFirst.us" tvg-name="Sports First TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sports-first-us.png" group-title="Sports",Sports First TV
+https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8#skym3u.dev
