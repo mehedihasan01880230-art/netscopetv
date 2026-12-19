@@ -204,7 +204,7 @@ https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8
 #EXTINF:-1 tvg-id="FoxCricket.au" tvg-name="Fox Cricket" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/fox-cricket-au.png" group-title="Sports",Fox Cricket
 http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/4748.ts#fb:M3U_World_4K
 
-#EXTINF:-1 tvg-id="PTVSports.pk" tvg-name="PTV Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e4/PTV_Sports.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Sports",PTV Sports
+#EXTINF:-1 tvg-id="PTVSports.pk" tvg-name="PTV Sports" tvg-logo="https://en.wikipedia.org/wiki/PTV_Sports#/media/File:PTV_Sports.png" group-title="Sports",PTV Sports
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 tvg-id="TSports.bd" tvg-name="T Sports BD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/t-sports-bd.png" group-title="Sports",T Sports BD
