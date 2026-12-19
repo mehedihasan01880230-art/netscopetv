@@ -33,7 +33,7 @@ https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd.m3u8
 #EXTINF:-1 tvg-id="IndependentTV.bd" tvg-name="Independent TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/independent-tv-bd.png" group-title="News",Independent TV
 https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
 
-#EXTINF:-1 tvg-id="JagoNews.bd" tvg-name="Jago News" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Jagonews24_logo.png" group-title="News",Jago News
+#EXTINF:-1 tvg-id="JagoNews.bd" tvg-name="Jago News" tvg-logo="https://yt3.googleusercontent.com/Zh_G7PorE_-ObBppz339ViA_mQFfKEsepNnoBoUkdjQFEn--KGXo3Hyrz4FsZ2KTd2KIqdJoTw=s900-c-k-c0x00ffffff-no-rj" group-title="News",Jago News
 https://iptvlive.ahmed-bd-org.workers.dev/jago-news-24-1/index.m3u8#fb:M3U_World_4K
 
 #EXTINF:-1 tvg-id="ATNNews.bd" tvg-name="ATN News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/atn-news-bd.png" group-title="News",ATN News
