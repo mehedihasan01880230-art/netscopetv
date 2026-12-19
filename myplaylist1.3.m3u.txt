@@ -180,7 +180,7 @@ https://d1h8whhtg5u7om.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-name="Cartoon Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cartoon-network-us.png" group-title="Documentary & Kids",Cartoon Network
 https://tvsen5.aynaott.com/cartoonnetwork/index.m3u8#fb:M3U_World_4K
 
-#EXTINF:-1 tvg-id="WillowTV.us" tvg-name="Willow TV 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/willow-us.png" group-title="Sports",Willow TV 1
+#EXTINF:-1 tvg-id="WillowTV.us" tvg-name="Willow TV 1" tvg-logo="https://bobgoldpr.com/wp-content/uploads/2024/10/Willow-Sports-Stacked-Logo-White-e1728946503266.png" group-title="Sports",Willow TV 1
 https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8
 
 #EXTINF:-1 tvg-id="WillowTV2.us" tvg-name="Willow TV 2" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/a78c6a1611a6d11292d6ea39dea9babb09a2e1b381e4f235d7cd813e127b40dd.jpg" group-title="Sports",Willow TV 2
