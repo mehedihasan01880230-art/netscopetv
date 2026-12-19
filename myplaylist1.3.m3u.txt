@@ -189,7 +189,7 @@ https://tvsen3.aynaott.com/Sports1/mono.m3u8#fb:M3U_World_4K
 #EXTINF:-1 tvg-id="WillowTV3.us" tvg-name="Willow TV 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/willow-us.png" group-title="Sports",Willow TV 3
 https://tvsen7.aynaott.com/rEBp38Ax/tracks-v1a1/mono.ts.m3u8#fb:M3U_World_4K
 
-#EXTINF:-1 tvg-id="Tapmad1.pk" tvg-name="Tapmad 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/pakistan/tapmad-pk.png" group-title="Sports",Tapmad 1
+#EXTINF:-1 tvg-id="Tapmad1.pk" tvg-name="Tapmad 1" tvg-logo="https://play-lh.googleusercontent.com/x6Sl5ty0KOGrEtJbz_cD3Y93mbYVZ6PAwdQwFRqmvTW98K7gPRbKmhQXepG7I8TCFchnQF7T5uz01YwpG2VaaA=w416-h235-rw" group-title="Sports",Tapmad 1
 https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
 
 #EXTINF:-1 tvg-id="Tapmad2.pk" tvg-name="Tapmad 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/pakistan/tapmad-pk.png" group-title="Sports",Tapmad 2
