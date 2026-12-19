@@ -27,7 +27,7 @@ https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8
 #EXTINF:-1 tvg-id="News24.bd" tvg-name="News 24" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/news-24-bd.png" group-title="News",News 24
 https://tvsen6.aynaott.com/dsrhshRnsfmjsfj/index.m3u8
 
-#EXTINF:-1 tvg-id="Channel1.bd" tvg-name="Channel 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/0/0c/Channel_1_Logo_Bangladesh.png/960px-Channel_1_Logo_Bangladesh.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail&_=20260206024528" group-title="Bangladesh",Channel 1
+#EXTINF:-1 tvg-id="Channel1.bd" tvg-name="Channel 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/0/0c/Channel_1_Logo_Bangladesh.png/960px-Channel_1_Logo_Bangladesh.png" group-title="Bangladesh",Channel 1
 https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd.m3u8
 
 #EXTINF:-1 tvg-id="IndependentTV.bd" tvg-name="Independent TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/independent-tv-bd.png" group-title="News",Independent TV
