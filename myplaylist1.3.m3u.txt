@@ -33,6 +33,9 @@ https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd.m3u8
 #EXTINF:-1 tvg-id="IndependentTV.bd" tvg-name="Independent TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/independent-tv-bd.png" group-title="News",Independent TV
 https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
 
+#EXTINF:-1 tvg-id="Starnews.bd" tvg-name="Star News" tvg-logo="https://en.wikipedia.org/wiki/Star_News_(Bangladesh)#/media/File:Star_News_Bangladesh_Logo.svg" group-title="News",Independent TV
+https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8#skym3u.dev
+
 #EXTINF:-1 tvg-id="JagoNews.bd" tvg-name="Jago News" tvg-logo="https://yt3.googleusercontent.com/Zh_G7PorE_-ObBppz339ViA_mQFfKEsepNnoBoUkdjQFEn--KGXo3Hyrz4FsZ2KTd2KIqdJoTw=s900-c-k-c0x00ffffff-no-rj" group-title="News",Jago News
 https://iptvlive.ahmed-bd-org.workers.dev/jago-news-24-1/index.m3u8#fb:M3U_World_4K
 
@@ -90,8 +93,8 @@ https://paid.freemahytr.workers.dev/ch/22.m3u8
 #EXTINF:-1 tvg-id="SATV.bd" tvg-name="SA TV" tvg-logo="https://en.wikipedia.org/wiki/SA_TV#/media/File:SA_TV_Bangladesh_Logo.svg" group-title="Bangladesh",SA TV
 https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8#skym3u.dev
 
-#EXTINF:-1 tvg-id="BanglaTV.bd" tvg-name="Bangla TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/bangla-tv-bd.png" group-title="Bangladesh",Bangla TV
-https://paid.freemahytr.workers.dev/ch/4.m3u8
+#EXTINF:-1 tvg-id="BanglaTV.bd" tvg-name="Bangla TV" tvg-logo="https://en.wikipedia.org/wiki/Bangla_TV#/media/File:Bangla_TV_logo.svg" group-title="Bangladesh",Bangla TV
+https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8#skym3u.dev
 
 #EXTINF:-1 tvg-id="Channel9.bd" tvg-name="Channel 9" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/f/ff/Channel9_bd.svg/1280px-Channel9_bd.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Bangladesh",Channel 9
 https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
@@ -108,8 +111,8 @@ https://paid.freemahytr.workers.dev/ch/1.m3u8
 #EXTINF:-1 tvg-id="GlobalTV.bd" tvg-name="Global TV" tvg-logo="https://en.wikipedia.org/wiki/Global_Television_(Bangladeshi_TV_channel)#/media/File:Global_Television_Logo_BD.svg" group-title="Bangladesh",Global TV
 https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8#skym3u.dev
 
-#EXTINF:-1 tvg-id="MohonaTV.bd" tvg-name="Mohona TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/mohona-tv-bd.png" group-title="Bangladesh",Mohona TV
-https://paid.freemahytr.workers.dev/ch/33.m3u8
+#EXTINF:-1 tvg-id="MohonaTV.bd" tvg-name="Mohona TV" tvg-logo="https://en.wikipedia.org/wiki/Mohona_Television#/media/File:Mohona_tv_Logo.svg" group-title="Bangladesh",Mohona TV
+https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8#skym3u.dev
 
 #EXTINF:-1 tvg-id="ChannelEurope.uk" tvg-name="Channel Europe" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-europe-uk.png" group-title="Bangladesh",Channel Europe
 https://stream.channeleuropetvboxlondon.co.uk/live/channeleurope/chunklist_w572284654.m3u8
