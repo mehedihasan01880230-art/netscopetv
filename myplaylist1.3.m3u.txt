@@ -87,8 +87,8 @@ https://paid.freemahytr.workers.dev/ch/23.m3u8
 #EXTINF:-1 tvg-id="EkhonTV.bd" tvg-name="Ekhon TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/ekhon-tv-bd.png" group-title="News",Ekhon TV
 https://paid.freemahytr.workers.dev/ch/22.m3u8
 
-#EXTINF:-1 tvg-id="SATV.bd" tvg-name="SA TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/sa-tv-bd.png" group-title="Bangladesh",SA TV
-https://paid.freemahytr.workers.dev/ch/42.m3u8
+#EXTINF:-1 tvg-id="SATV.bd" tvg-name="SA TV" tvg-logo="https://en.wikipedia.org/wiki/SA_TV#/media/File:SA_TV_Bangladesh_Logo.svg" group-title="Bangladesh",SA TV
+https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8#skym3u.dev
 
 #EXTINF:-1 tvg-id="BanglaTV.bd" tvg-name="Bangla TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/bangla-tv-bd.png" group-title="Bangladesh",Bangla TV
 https://paid.freemahytr.workers.dev/ch/4.m3u8
