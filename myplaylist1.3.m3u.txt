@@ -15,8 +15,8 @@ https://sonydaimenew.akamaized.net/hls/live/2120306/Footlive2012/ENG/master.m3u8
 #EXTINF:-1 tvg-id="SomoyTV.bd" tvg-name="Somoy TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/somoy-tv-bd.png" group-title="News",Somoy TV
 https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
 
-#EXTINF:-1 tvg-id="EkattorTV.bd" tvg-name="Ekattor TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/ekattor-tv-bd.png" group-title="News",Ekattor TV
-https://tvsen6.aynaott.com/EWDrV5Qskaeryhajhjhjh/index.m3u8
+#EXTINF:-1 tvg-id="EkattorTV.bd" tvg-name="Ekattor TV" tvg-logo="https://en.wikipedia.org/wiki/Ekattor_TV#/media/File:Ekattor_TV_logo.svg" group-title="News",Ekattor TV
+http://premiumtvs.space/live/YqXTywueEV/damp2purchase/428.ts
 
 #EXTINF:-1 tvg-id="JamunaTV.bd" tvg-name="Jamuna TV" tvg-logo="https://en.wikipedia.org/wiki/Jamuna_Television#/media/File:Jamuna_TV_logo.svg" group-title="News",Jamuna TV
 https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
