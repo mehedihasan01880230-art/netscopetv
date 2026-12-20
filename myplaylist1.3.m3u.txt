@@ -45,7 +45,7 @@ https://paid.freemahytr.workers.dev/ch/2.m3u8
 #EXTINF:-1 tvg-id="ATNBanglaUK.uk" tvg-name="ATN Bangla UK" tvg-logo="https://play-lh.googleusercontent.com/NYJF4BpndFc7T-IAo3SVi-GnFFZM4idAnfuKD_laMhVz2ShsTfQrqdqsNcaVkec3jzLIeql7wllbuwow0JPDQk0" group-title="Bangladesh",ATN Bangla UK
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8#skym3u.dev
 
-#EXTINF:-1 tvg-id="RTV.bd" tvg-name="RTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/rtv-bd.png" group-title="Bangladesh",RTV
+#EXTINF:-1 tvg-id="RTV.bd" tvg-name="RTV" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/4/4e/Rtv_bangladesh.svg/1280px-Rtv_bangladesh.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Bangladesh",RTV
 https://tvsen5.aynaott.com/drtnsxursudrttnmnmftjtjk/index.m3u8
 
 #EXTINF:-1 tvg-id="MyTV.bd" tvg-name="My TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/my-tv-bd.png" group-title="Bangladesh",My TV HD
