@@ -105,8 +105,8 @@ https://paid.freemahytr.workers.dev/ch/6.m3u8
 #EXTINF:-1 tvg-id="AsianTV.bd" tvg-name="Asian TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/asian-tv-bd.png" group-title="Bangladesh",Asian TV
 https://paid.freemahytr.workers.dev/ch/1.m3u8
 
-#EXTINF:-1 tvg-id="GlobalTV.bd" tvg-name="Global TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/global-tv-bd.png" group-title="Bangladesh",Global TV
-https://paid.freemahytr.workers.dev/ch/25.m3u8
+#EXTINF:-1 tvg-id="GlobalTV.bd" tvg-name="Global TV" tvg-logo="https://en.wikipedia.org/wiki/Global_Television_(Bangladeshi_TV_channel)#/media/File:Global_Television_Logo_BD.svg" group-title="Bangladesh",Global TV
+https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8#skym3u.dev
 
 #EXTINF:-1 tvg-id="MohonaTV.bd" tvg-name="Mohona TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/mohona-tv-bd.png" group-title="Bangladesh",Mohona TV
 https://paid.freemahytr.workers.dev/ch/33.m3u8
