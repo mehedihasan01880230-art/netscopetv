@@ -78,7 +78,7 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 #EXTINF:-1 tvg-id="Banglavision.bd" tvg-name="Bangla Vision" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/banglavision-bd.png" group-title="Bangladesh",Bangla Vision
 https://tvsen5.aynaott.com/tgUzrtunsdrhnsn/index.m3u8
 
-#EXTINF:-1 tvg-id="Channeli.bd" tvg-name="Channel i" tvg-logo="https://en.wikipedia.org/wiki/Channel_i#/media/File:Channel-i.svg" group-title="Bangladesh",Channel i
+#EXTINF:-1 tvg-id="Channeli.bd" tvg-name="Channel i" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-i.png" group-title="Bangladesh",Channel i
 https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8#skym3u.dev
 
 #EXTINF:-1 tvg-id="BoishakhiTV.bd" tvg-name="Boishakhi TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/boishakhi-tv-bd.png" group-title="Bangladesh",Boishakhi TV
