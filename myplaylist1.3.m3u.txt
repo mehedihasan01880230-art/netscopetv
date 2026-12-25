@@ -126,6 +126,9 @@ http://103.190.133.68:1935/news21live/live/playlist.m3u8#fb:M3U_World_4K
 #EXTINF:-1 tvg-id="ChannelS.uk" tvg-name="Channel S" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-s-uk.png" group-title="Bangladesh",Channel S
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Channel52.bd" tvg-name="Channel 52" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-s-uk.png" group-title="Bangladesh",Channel S
+https://tvsen6.aynaott.com/channel52/index.m3u8
+
 #EXTINF:-1 tvg-id="MadaniChannelBangla.bd" tvg-name="Madani Channel Bangla" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/pakistan/madani-channel-pk.png" group-title="Islamic",Madani Channel Bangla
 https://tvsen7.aynaott.com/MadaniTV/index.m3u8#skym3u.dev
 
