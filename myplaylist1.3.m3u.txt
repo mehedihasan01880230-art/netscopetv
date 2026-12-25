@@ -18,7 +18,7 @@ https://tvsen6.aynaott.com/pF66TkzxfnunSF/index.m3u8
 #EXTINF:-1 tvg-id="SomoyTV.bd" tvg-name="Somoy TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/somoy-tv-bd.png" group-title="News",Somoy TV
 https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
 
-#EXTINF:-1 tvg-id="EkattorTV.bd" tvg-name="Ekattor TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ekhon-tv.png" group-title="News",Ekattor TV
+#EXTINF:-1 tvg-id="EkattorTV.bd" tvg-name="Ekattor TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ekattor-tv.png" group-title="News",Ekattor TV
 https://tvsen6.aynaott.com/EWDrV5QskaAdf/index.m3u8
 
 #EXTINF:-1 tvg-id="JamunaTV.bd" tvg-name="Jamuna TV" tvg-logo="https://en.wikipedia.org/wiki/Jamuna_Television#/media/File:Jamuna_TV_logo.svg" group-title="News",Jamuna TV
@@ -66,7 +66,7 @@ https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8
 #EXTINF:-1 tvg-id="NTVUK.uk" tvg-name="NTV UK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/ntv-bd.png" group-title="Bangladesh",NTV UK
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8#fb:M3U_World_4K
 
-#EXTINF:-1 tvg-id="DeshTV.bd" tvg-name="Desh TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/desh-tv-bd.png" group-title="Bangladesh",Desh TV
+#EXTINF:-1 tvg-id="DeshTV.bd" tvg-name="Desh TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/desh-tv.png" group-title="Bangladesh",Desh TV
 https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
 
 #EXTINF:-1 tvg-id="DeeptoTV.bd" tvg-name="Deepto TV" tvg-logo="https://en.wikipedia.org/wiki/Deepto_TV#/media/File:Logo_of_Deepto_TV.svg" group-title="Bangladesh",Deepto TV2
