@@ -66,7 +66,7 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 #EXTINF:-1 tvg-id="DeshTV.bd" tvg-name="Desh TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/desh-tv-bd.png" group-title="Bangladesh",Desh TV
 https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
 
-#EXTINF:-1 tvg-id="DeeptoTV.bd" tvg-name="Deepto TV" tvg-logo="https://en.wikipedia.org/wiki/Deepto_TV#/media/File:Logo_of_Deepto_TV.svg" group-title="Bangladesh",Deepto TV
+#EXTINF:-1 tvg-id="DeeptoTV.bd" tvg-name="Deepto TV" tvg-logo="https://en.wikipedia.org/wiki/Deepto_TV#/media/File:Logo_of_Deepto_TV.svg" group-title="Bangladesh",Deepto TV2
 https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8#skym3u.dev
 
 #EXTINF:-1 tvg-id="GTV.bd" tvg-name="GTV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/g-tv.png" group-title="Bangladesh",GTV
@@ -111,6 +111,9 @@ https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8#skym3u.dev
 #EXTINF:-1 tvg-id="MohonaTV.bd" tvg-name="Mohona TV" tvg-logo="https://en.wikipedia.org/wiki/Mohona_Television#/media/File:Mohona_tv_Logo.svg" group-title="Bangladesh",Mohona TV
 https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8#skym3u.dev
 
+#EXTINF:-1 tvg-id="Thikana.bd" tvg-name="Thikana TV" tvg-logo="https://en.wikipedia.org/wiki/Mohona_Television#/media/File:Mohona_tv_Logo.svg" group-title="Bangladesh",Mohona TV
+https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="GSeries.bd" tvg-name="G Series Live" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/G-Series_logo.png" group-title="Entertainment",G Series Live
 https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8#fb:M3U_World_4K
 
@@ -119,9 +122,6 @@ http://alvetv.com/moviebanglatv/8080/index.m3u8
 
 #EXTINF:-1 tvg-id="News21.bd" tvg-name="News 21" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/news-24-bd.png" group-title="News",News 21
 http://103.190.133.68:1935/news21live/live/playlist.m3u8#fb:M3U_World_4K
-
-#EXTINF:-1 tvg-id="JATV.bd" tvg-name="JA TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/ja-tv-bd.png" group-title="Bangladesh",JA TV
-
 
 #EXTINF:-1 tvg-id="ChannelS.uk" tvg-name="Channel S" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-s-uk.png" group-title="Bangladesh",Channel S
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
