@@ -1,0 +1,155 @@
+#EXTM3U refresh="60" m3uautoload="1" cache="500"
+#EXTINF:-1 tvg-id="BTV.bd" tvg-name="BTV" tvg-logo="https://thumb.wikimedia.org/wikipedia/bn/thumb/c/ca/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg/250px-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg.png?utm_source=bn.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Bangladesh Public & Regional",BTV
+https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
+#EXTINF:-1 tvg-id="BTVChattogram.bd" tvg-name="BTV Chattogram" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/5/52/BTV_Chattogram_Logo.svg/250px-BTV_Chattogram_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Bangladesh Public & Regional",BTV Chattogram
+https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
+#EXTINF:-1 tvg-id="Channel1.bd" tvg-name="Channel 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/0/0c/Channel_1_Logo_Bangladesh.png/960px-Channel_1_Logo_Bangladesh.png" group-title="Bangladesh Public & Regional",Channel 1
+https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd.m3u8
+#EXTINF:-1 tvg-id="ATNNews.bd" tvg-name="ATN News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/atn-news-bd.png" group-title="Bangladesh News",ATN News
+https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8
+#EXTINF:-1 tvg-id="BTVNews.bd" tvg-name="BTV News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/BTV_NEWS_Logo_-_Bangladesh_Television.png" group-title="Bangladesh News",BTV News
+https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8#skym3u.dev
+#EXTINF:-1 tvg-id="Channel24.bd" tvg-name="Channel 24" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/9/9b/Logo_of_Channel_24_%28Bangladesh%29.svg/1280px-Logo_of_Channel_24_%28Bangladesh%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Bangladesh News",Channel 24
+https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8
+#EXTINF:-1 tvg-id="DBCNews.bd" tvg-name="DBC News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/dbc-news-bd.png" group-title="Bangladesh News",DBC News
+https://tvsen6.aynaott.com/pF66TkzxfnunSF/index.m3u8
+#EXTINF:-1 tvg-id="EkattorTV.bd" tvg-name="Ekattor TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ekhon-tv.png" group-title="Bangladesh News",Ekattor TV
+https://tvsen6.aynaott.com/EWDrV5QskaAdf/index.m3u8
+#EXTINF:-1 tvg-id="EkhonTV.bd" tvg-name="Ekhon TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/ekhon-tv-bd.png" group-title="Bangladesh News",Ekhon TV
+https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
+#EXTINF:-1 tvg-id="IndependentTV.bd" tvg-name="Independent TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/independent-tv.png" group-title="Bangladesh News",Independent TV
+https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
+#EXTINF:-1 tvg-id="JagoNews.bd" tvg-name="Jago News" tvg-logo="https://yt3.googleusercontent.com/Zh_G7PorE_-ObBppz339ViA_mQFfKEsepNnoBoUkdjQFEn--KGXo3Hyrz4FsZ2KTd2KIqdJoTw=s900-c-k-c0x00ffffff-no-rj" group-title="Bangladesh News",Jago News
+https://iptvlive.ahmed-bd-org.workers.dev/jago-news-24-1/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="JamunaTV.bd" tvg-name="Jamuna TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/jamuna-tv-bd.png" group-title="Bangladesh News",Jamuna TV
+https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
+#EXTINF:-1 tvg-id="News21.bd" tvg-name="News 21" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/news-24-bd.png" group-title="Bangladesh News",News 21
+http://103.190.133.68:1935/news21live/live/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="News24.bd" tvg-name="News 24" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/news-24-bd.png" group-title="Bangladesh News",News 24
+https://tvsen6.aynaott.com/dsrhshRAfAvfsde/index.m3u8
+#EXTINF:-1 tvg-id="sangsad.bd" tvg-name="Sangsad Tv" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/a/a6/Sangsad_Television_Emblem.svg/250px-Sangsad_Television_Emblem.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Bangladesh News",Sangsad TV
+https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_shangshad/index.m3u8
+#EXTINF:-1 tvg-id="SomoyTV.bd" tvg-name="Somoy TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/somoy-tv-bd.png" group-title="Bangladesh News",Somoy TV
+https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
+#EXTINF:-1 tvg-id="Starnews.bd" tvg-name="Star News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/star-news-bd.png" group-title="Bangladesh News",Star News
+https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8#skym3u.dev
+#EXTINF:-1 tvg-id="AnandaTV.bd" tvg-name="Ananda TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/ananda-tv-bd.png" group-title="Bangladesh Entertainment",Ananda TV
+https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
+#EXTINF:-1 tvg-id="AsianTV.bd" tvg-name="Asian TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/asian-tv-bd.png" group-title="Bangladesh Entertainment",Asian TV
+https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
+#EXTINF:-1 tvg-id="ATNBangla.bd" tvg-name="ATN Bangla" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/atn-bangla-bd.png" group-title="Bangladesh Entertainment",ATN Bangla
+https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8
+#EXTINF:-1 tvg-id="ATNBanglaUK.uk" tvg-name="ATN Bangla UK" tvg-logo="https://play-lh.googleusercontent.com/NYJF4BpndFc7T-IAo3SVi-GnFFZM4idAnfuKD_laMhVz2ShsTfQrqdqsNcaVkec3jzLIeql7wllbuwow0JPDQk0" group-title="Bangladesh Entertainment",ATN Bangla UK
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8#skym3u.dev
+#EXTINF:-1 tvg-id="BanglaTV.bd" tvg-name="Bangla TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/bangla-tv-bd.png" group-title="Bangladesh Entertainment",Bangla TV
+https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8#skym3u.dev
+#EXTINF:-1 tvg-id="Banglavision.bd" tvg-name="Bangla Vision" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/banglavision-bd.png" group-title="Bangladesh Entertainment",Bangla Vision
+https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8
+#EXTINF:-1 tvg-id="BijoyTV.bd" tvg-name="Bijoy TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/bijoy-tv-bd.png" group-title="Bangladesh Entertainment",Bijoy TV
+https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
+#EXTINF:-1 tvg-id="BoishakhiTV.bd" tvg-name="Boishakhi TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/boishakhi-tv-bd.png" group-title="Bangladesh Entertainment",Boishakhi TV
+https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8
+#EXTINF:-1 tvg-id="Channel52.bd" tvg-name="Channel 52" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-s-uk.png" group-title="Bangladesh Entertainment",Channel 52
+https://tvsen6.aynaott.com/channel52/index.m3u8
+#EXTINF:-1 tvg-id="Channel9.bd" tvg-name="Channel 9" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/f/ff/Channel9_bd.svg/1280px-Channel9_bd.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Bangladesh Entertainment",Channel 9
+https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8
+#EXTINF:-1 tvg-id="Channeli.bd" tvg-name="Channel i" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-i.png" group-title="Bangladesh Entertainment",Channel i
+https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8
+#EXTINF:-1 tvg-id="ChannelS.uk" tvg-name="Channel S" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-s-uk.png" group-title="Bangladesh Entertainment",Channel S
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="DeeptoTV.bd" tvg-name="Deepto TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/deepto-tv-bd.png" group-title="Bangladesh Entertainment",Deepto TV
+https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8#skym3u.dev
+#EXTINF:-1 tvg-id="DeshTV.bd" tvg-name="Desh TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/desh-tv-bd.png" group-title="Bangladesh Entertainment",Desh TV
+https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
+#EXTINF:-1 tvg-id="EkusheyTV.bd" tvg-name="Ekushey TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/ekushey-tv-bd.png" group-title="Bangladesh Entertainment",Ekushey TV
+https://tvsen6.aynaott.com/y4mEVZNAAGbbZX/index.m3u8
+#EXTINF:-1 tvg-id="GlobalTV.bd" tvg-name="Global TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/global-tv-bd.png" group-title="Bangladesh Entertainment",Global TV
+https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8#skym3u.dev
+#EXTINF:-1 tvg-id="GTV.bd" tvg-name="GTV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/g-tv.png" group-title="Bangladesh Entertainment",GTV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="MaasrangaTV.bd" tvg-name="Maasranga TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/maasranga-tv.png" group-title="Bangladesh Entertainment",Maasranga TV
+https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8
+#EXTINF:-1 tvg-id="MohonaTV.bd" tvg-name="Mohona TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/mohona-tv-bd.png" group-title="Bangladesh Entertainment",Mohona TV
+https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8#skym3u.dev
+#EXTINF:-1 tvg-id="MyTV.bd" tvg-name="My TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/my-tv-bd.png" group-title="Bangladesh Entertainment",My TV HD
+https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
+#EXTINF:-1 tvg-id="NTV.bd" tvg-name="NTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/ntv-bd.png" group-title="Bangladesh Entertainment",NTV
+https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8
+#EXTINF:-1 tvg-id="NTVUK.uk" tvg-name="NTV UK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/ntv-bd.png" group-title="Bangladesh Entertainment",NTV UK
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="RTV.bd" tvg-name="RTV" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/4/4e/Rtv_bangladesh.svg/1280px-Rtv_bangladesh.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Bangladesh Entertainment",RTV
+https://tvsen5.aynaott.com/drtnsxursudrttnmnmftjtjk/index.m3u8
+#EXTINF:-1 tvg-id="SATV.bd" tvg-name="SA TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/sa-tv-bd.png" group-title="Bangladesh Entertainment",SA TV
+https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8#skym3u.dev
+#EXTINF:-1 tvg-id="Thikana.bd" tvg-name="Thikana TV" tvg-logo="https://en.wikipedia.org/wiki/Mohona_Television#/media/File:Mohona_tv_Logo.svg" group-title="Bangladesh Entertainment",Thikana TV
+https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
+#EXTINF:-1 tvg-id="GSeries.bd" tvg-name="G Series Live" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/g-series-bd.png" group-title="Entertainment & Movies",G Series Live
+https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="MovieBangla.bd" tvg-name="Movie Bangla" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/movie-bangla-tv-bd.png" group-title="Entertainment & Movies",Movie Bangla
+http://alvetv.com/moviebanglatv/8080/index.m3u8
+#EXTINF:-1 tvg-id="IqraBangla.uk" tvg-name="Iqra Bangla TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/iqra-bangla-uk.png" group-title="Islamic & Holy Places",Iqra Bangla TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8
+#EXTINF:-1 tvg-id="MadaniChannelBangla.bd" tvg-name="Madani Channel Bangla" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/pakistan/madani-channel-pk.png" group-title="Islamic & Holy Places",Madani Channel Bangla
+https://tvsen7.aynaott.com/MadaniTV/index.m3u8#skym3u.dev
+#EXTINF:-1 tvg-id="MadaniChannelBanglaHD.bd" tvg-name="Madani Channel Bangla HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/pakistan/madani-channel-pk.png" group-title="Islamic & Holy Places",Madani Channel Bangla HD
+https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
+#EXTINF:-1 tvg-id="AlSunnahAlNabawiyah.sa" tvg-name="Madina Live" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/saudi-arabia/saudi-sunnah-sa.png" group-title="Islamic & Holy Places",Madina Live
+https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
+#EXTINF:-1 tvg-id="AlQuranAlKareem.sa" tvg-name="Makka Live" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/saudi-arabia/saudi-quran-sa.png" group-title="Islamic & Holy Places",Makka Live
+http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="Beinsportsextra.de" tvg-name="Bein Sports Extra" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/sport1-de.png" group-title="Sports",BeIN Sports Xtra
+https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8#skym3u.dev
+#EXTINF:-1 tvg-id="Cricbuzz.in" tvg-name="Cricbuzz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/cricbuzz-in.png" group-title="Sports",Cricbuzz
+https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Cricbuzz.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="Cricbuzz2.in" tvg-name="Cricbuzz 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/cricbuzz-in.png" group-title="Sports",Cricbuzz 2
+http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="CricketGold.in" tvg-name="Cricket Gold" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/ten-cricket-in.png" group-title="Sports",Cricket Gold
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/89c639380cad51673fb21749602db018/4.m3u8?vg_cp=true&channel_name=cricketgold&ads.partner=yupptv&ads.network_name=yupptv#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="DDSports.in" tvg-name="DD Sports (720p)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/dd-sports-in.png" group-title="Sports",DD Sports (720p)
+https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="FoxSports1.us" tvg-name="Fox Sports 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-sports-1-us.png" group-title="Sports",Fox Sports 1
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="MSports.pk" tvg-name="M Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/pakistan/ptv-sports-pk.png" group-title="Sports",M Sports
+https://cdn.rabta.stream/M-Sports/index.m3u8#skym3u.dev
+#EXTINF:-1 tvg-id="PTVSports.pk" tvg-name="PTV Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/pakistan/ptv-sports-pk.png" group-title="Sports",PTV Sports
+https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-id="SonySportsTen2.in" tvg-name="Sony Sports 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-sports-ten-2-in.png" group-title="Sports",Sony Sports 2
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
+#EXTINF:-1 tvg-id="SonySportsTen5.in" tvg-name="Sony Sports 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-sports-ten-5-in.png" group-title="Sports",Sony Sports 5
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
+#EXTINF:-1 tvg-id="SportsFirst.us" tvg-name="Sports First TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/sports-first-us.png" group-title="Sports",Sports First TV
+https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8#skym3u.dev
+#EXTINF:-1 tvg-id="SportsGrid.us" tvg-name="SportsGrid" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/sportsgrid-us.png" group-title="Sports",SportsGrid
+https://tvsen6.aynaott.com/SportsGrid/index.m3u8#skym3u.dev
+#EXTINF:-1 tvg-id="TSports.bd" tvg-name="T Sports HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/bangladesh/t-sports-bd.png" group-title="Sports",T Sports BD
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+#EXTINF:-1 tvg-id="Tapmad1.pk" tvg-name="Tapmad 1" tvg-logo="https://play-lh.googleusercontent.com/x6Sl5ty0KOGrEtJbz_cD3Y93mbYVZ6PAwdQwFRqmvTW98K7gPRbKmhQXepG7I8TCFchnQF7T5uz01YwpG2VaaA=w416-h235-rw" group-title="Sports",Tapmad 1
+https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
+#EXTINF:-1 tvg-id="Tapmad2.pk" tvg-name="Tapmad 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/pakistan/tapmad-pk.png" group-title="Sports",Tapmad 2
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#EXTINF:-1 tvg-id="Tapmad3.pk" tvg-name="Tapmad 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/pakistan/tapmad-pk.png" group-title="Sports",Tapmad 3
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-id="TenCricket.in" tvg-name="Ten Cricket" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/ten-cricket-in.png" group-title="Sports",Ten Cricket
+https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
+#EXTINF:-1 tvg-id="TenSports.pk" tvg-name="Ten Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/pakistan/ten-sports-pk.png" group-title="Sports",Ten Sports
+https://live.msnetworks.net/ten-sports/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="TNTSports1.uk" tvg-name="TNT Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/tnt-sports-1-uk.png" group-title="Sports",TNT Sports 1
+https://tvsen5.aynaott.com/asdfadsfAWERve46/index.m3u8
+#EXTINF:-1 tvg-id="WillowTV2.us" tvg-name="Willow Cicbuzz" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/a78c6a1611a6d11292d6ea39dea9babb09a2e1b381e4f235d7cd813e127b40dd.jpg" group-title="Sports",Willow Sports 2
+https://tvsen3.aynaott.com/Sports1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="WillowTV3.us" tvg-name="Willow TV 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/willow-us.png" group-title="Sports",Willow Sports 3
+https://tvsen7.aynaott.com/rEBp38Ax/tracks-v1a1/mono.ts.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="WillowTV.us" tvg-name="Willow Sports" tvg-logo="https://bobgoldpr.com/wp-content/uploads/2024/10/Willow-Sports-Stacked-Logo-White-e1728946503266.png" group-title="Sports",Willow TV
+https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraEnglish.qa" tvg-name="Al Jazeera News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/al-jazeera-english-qa.png" group-title="International News",Al Jazeera News
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="FoxNews.us" tvg-name="Fox News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-news-us.png" group-title="International News",Fox News
+https://tvsen6.aynaott.com/foxnewszsderh/index.m3u8
+#EXTINF:-1 tvg-id="SkyNews.uk" tvg-name="Sky News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-news-uk.png" group-title="International News",Sky News
+https://tvsen5.aynaott.com/skynews/index.m3u8
+#EXTINF:-1 tvg-id="NatureTime.fr" tvg-name="Nature Time France" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/nature-time-fr.png" group-title="Documentary & Nature",Nature Time France
+https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="RealWild.uk" tvg-name="Real Wild" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/real-wild-uk.png" group-title="Documentary & Nature",Real Wild
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwild-tcl/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-id="WildPlanet.uk" tvg-name="Wild Planet" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/wild-planet-uk.png" group-title="Documentary & Nature",Wild Planet
+https://d1h8whhtg5u7om.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3u3ceovu5thv6/WildPlanet_GB.m3u8#fb:M3U_World_4K
