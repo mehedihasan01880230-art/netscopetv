@@ -235,4 +235,4 @@ https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8#skym3u.dev
 https://tvsen6.aynaott.com/SportsGrid/index.m3u8#skym3u.dev
 
 #EXTINF:-1 tvg-id="SportsFirst.us" tvg-name="Sports First TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/sports-first-us.png" group-title="Sports",Sports First TV
-https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8#skym3u.dev
+http://tv.netscopebd.com:8080/madanitvhd/tracks-v1a1/mono.m3u8
